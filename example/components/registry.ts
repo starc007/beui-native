@@ -41,6 +41,7 @@ import { TodoListShowcase } from "./todo-list-showcase";
 import { ToolApprovalShowcase } from "./tool-approval-showcase";
 import { ToolResultShowcase } from "./tool-result-showcase";
 import { VoiceOrbShowcase } from "./voice-orb-showcase";
+import { WheelPickerShowcase } from "./wheel-picker-showcase";
 
 export type ComponentEntry = {
   /** Route segment, matching the beui.dev slug where one exists. */
@@ -159,6 +160,13 @@ export const groups: ComponentGroup[] = [
         title: "Range Slider",
         description: "A bar thumb that glides between steps.",
         Showcase: RangeSliderShowcase,
+      },
+      {
+        slug: "wheel-picker",
+        title: "Wheel Picker",
+        description:
+          "Rows on a drum that coast and settle, with a date picker.",
+        Showcase: WheelPickerShowcase,
       },
       {
         slug: "switch",
