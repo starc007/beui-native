@@ -1,9 +1,11 @@
 import type { ComponentType } from "react";
 import { AccordionShowcase } from "./accordion-showcase";
+import { AddToCartShowcase } from "./add-to-cart-showcase";
 import { AgentActivityShowcase } from "./agent-activity-showcase";
 import { AlertShowcase } from "./alert-showcase";
 import { ApprovalCardShowcase } from "./approval-card-showcase";
 import { BadgeShowcase } from "./badge-showcase";
+import { BookmarkButtonShowcase } from "./bookmark-button-showcase";
 import { BottomSheetShowcase } from "./bottom-sheet-showcase";
 import { ButtonShowcase } from "./button-showcase";
 import { CardShowcase } from "./card-showcase";
@@ -11,19 +13,26 @@ import { CheckboxShowcase } from "./checkbox-showcase";
 import { CitationsShowcase } from "./citations-showcase";
 import { CodeBlockShowcase } from "./code-block-showcase";
 import { ColorPickerShowcase } from "./color-picker-showcase";
+import { ConfettiShowcase } from "./confetti-showcase";
+import { CopyButtonShowcase } from "./copy-button-showcase";
 import { ExpandableShowcase } from "./expandable-showcase";
 import { FileDiffShowcase } from "./file-diff-showcase";
+import { FollowButtonShowcase } from "./follow-button-showcase";
 import { ImageGenerationShowcase } from "./image-generation-showcase";
 import { InputShowcase } from "./input-showcase";
 import { KeypadShowcase } from "./keypad-showcase";
+import { LikeButtonShowcase } from "./like-button-showcase";
 import { LoaderShowcase } from "./loader-showcase";
 import { LoadingStatesShowcase } from "./loading-states-showcase";
+import { LockToggleShowcase } from "./lock-toggle-showcase";
 import { MenuShowcase } from "./menu-showcase";
 import { MessageBubbleShowcase } from "./message-bubble-showcase";
 import { MessageScrollerShowcase } from "./message-scroller-showcase";
 import { MessageShowcase } from "./message-showcase";
 import { MorphingModalShowcase } from "./morphing-modal-showcase";
 import { MultiSelectShowcase } from "./multi-select-showcase";
+import { MuteToggleShowcase } from "./mute-toggle-showcase";
+import { NotificationBellShowcase } from "./notification-bell-showcase";
 import { NumberShowcase } from "./number-showcase";
 import { OTPShowcase } from "./otp-showcase";
 import { PromptInputShowcase } from "./prompt-input-showcase";
@@ -31,6 +40,7 @@ import { RadioShowcase } from "./radio-showcase";
 import { RangeSliderShowcase } from "./range-slider-showcase";
 import { SelectShowcase } from "./select-showcase";
 import { SlideButtonShowcase } from "./slide-button-showcase";
+import { StarRatingShowcase } from "./star-rating-showcase";
 import { StreamingResponseShowcase } from "./streaming-response-showcase";
 import { SwipeShowcase } from "./swipe-showcase";
 import { SwitchShowcase } from "./switch-showcase";
@@ -40,6 +50,7 @@ import { ToastShowcase } from "./toast-showcase";
 import { TodoListShowcase } from "./todo-list-showcase";
 import { ToolApprovalShowcase } from "./tool-approval-showcase";
 import { ToolResultShowcase } from "./tool-result-showcase";
+import { UpvoteButtonShowcase } from "./upvote-button-showcase";
 import { VoiceOrbShowcase } from "./voice-orb-showcase";
 import { WheelPickerShowcase } from "./wheel-picker-showcase";
 
@@ -173,6 +184,81 @@ export const groups: ComponentGroup[] = [
         title: "Switch",
         description: "A weighty thumb that squishes and stretches.",
         Showcase: SwitchShowcase,
+      },
+    ],
+  },
+  {
+    title: "Micro-interactions",
+    items: [
+      {
+        slug: "like-button",
+        title: "Like Button",
+        description: "A heart that blooms, throws sparks and rolls its count.",
+        Showcase: LikeButtonShowcase,
+      },
+      {
+        slug: "bookmark-button",
+        title: "Bookmark Button",
+        description: "A ribbon that drops into the bookmark with a check.",
+        Showcase: BookmarkButtonShowcase,
+      },
+      {
+        slug: "star-rating",
+        title: "Star Rating",
+        description:
+          "Tap or drag; the stars fill in a wave and the last one pops.",
+        Showcase: StarRatingShowcase,
+      },
+      {
+        slug: "copy-button",
+        title: "Copy Button",
+        description: "The copy icon gives way to a check that draws itself.",
+        Showcase: CopyButtonShowcase,
+      },
+      {
+        slug: "follow-button",
+        title: "Follow Button",
+        description:
+          "Closes into a spinner, checks, then opens into Following.",
+        Showcase: FollowButtonShowcase,
+      },
+      {
+        slug: "confetti",
+        title: "Confetti",
+        description: "Paper that pops, tumbles and drifts down, from one call.",
+        Showcase: ConfettiShowcase,
+      },
+      {
+        slug: "upvote-button",
+        title: "Upvote Button",
+        description:
+          "Fills from the bottom as the arrow shoots out and a +1 floats.",
+        Showcase: UpvoteButtonShowcase,
+      },
+      {
+        slug: "notification-bell",
+        title: "Notification Bell",
+        description:
+          "Swings with ring waves; the badge pops, bumps and tucks away.",
+        Showcase: NotificationBellShowcase,
+      },
+      {
+        slug: "lock-toggle",
+        title: "Lock Toggle",
+        description: "The shackle drops home with a knock and the key turns.",
+        Showcase: LockToggleShowcase,
+      },
+      {
+        slug: "mute-toggle",
+        title: "Mute Toggle",
+        description: "Waves fold into the speaker and a slash cuts through.",
+        Showcase: MuteToggleShowcase,
+      },
+      {
+        slug: "add-to-cart",
+        title: "Add to Cart",
+        description: "A button that opens into a stepper with a rolling count.",
+        Showcase: AddToCartShowcase,
       },
     ],
   },

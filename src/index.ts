@@ -1,3 +1,5 @@
+export type { AddToCartLabels, AddToCartProps } from "./components/add-to-cart";
+export { AddToCart, addToCartLabels } from "./components/add-to-cart";
 export type {
   AgentActivityContentType,
   AgentActivityItem,
@@ -45,6 +47,14 @@ export type {
   ApprovalCardStatus,
 } from "./components/approval-card";
 export { ApprovalCard } from "./components/approval-card";
+export type {
+  BookmarkButtonLabels,
+  BookmarkButtonProps,
+} from "./components/bookmark-button";
+export {
+  BookmarkButton,
+  bookmarkButtonLabels,
+} from "./components/bookmark-button";
 export type {
   BottomSheetHeaderProps,
   BottomSheetLabels,
@@ -147,6 +157,13 @@ export {
   rgbaToHsva,
   useColorPicker,
 } from "./components/color-picker";
+export type { ConfettiHostProps, ConfettiOptions } from "./components/confetti";
+export { ConfettiHost, confetti } from "./components/confetti";
+export type {
+  CopyButtonLabels,
+  CopyButtonProps,
+} from "./components/copy-button";
+export { CopyButton, copyButtonLabels } from "./components/copy-button";
 export type {
   ExpandableButtonProps,
   ExpandableChipProps,
@@ -162,6 +179,11 @@ export type {
   FileDiffStatus,
 } from "./components/file-diff";
 export { FileDiff } from "./components/file-diff";
+export type {
+  FollowButtonLabels,
+  FollowButtonProps,
+} from "./components/follow-button";
+export { FollowButton, followButtonLabels } from "./components/follow-button";
 export type {
   ImageGenerationProps,
   ImageGenerationStatus,
@@ -187,6 +209,11 @@ export {
   KeypadRow,
   KeypadSpacer,
 } from "./components/keypad";
+export type {
+  LikeButtonLabels,
+  LikeButtonProps,
+} from "./components/like-button";
+export { LikeButton, likeButtonLabels } from "./components/like-button";
 export type { LoaderProps, LoaderVariant } from "./components/loader";
 export { Loader } from "./components/loader";
 export type {
@@ -200,6 +227,11 @@ export {
   ReasoningText,
   ThinkingShimmer,
 } from "./components/loading-states";
+export type {
+  LockToggleLabels,
+  LockToggleProps,
+} from "./components/lock-toggle";
+export { LockToggle, lockToggleLabels } from "./components/lock-toggle";
 export type {
   MenuCheckboxItemProps,
   MenuContentProps,
@@ -299,6 +331,19 @@ export {
   MultiSelectValue,
 } from "./components/multi-select";
 export type {
+  MuteToggleLabels,
+  MuteToggleProps,
+} from "./components/mute-toggle";
+export { MuteToggle, muteToggleLabels } from "./components/mute-toggle";
+export type {
+  NotificationBellLabels,
+  NotificationBellProps,
+} from "./components/notification-bell";
+export {
+  NotificationBell,
+  notificationBellLabels,
+} from "./components/notification-bell";
+export type {
   AnimatedNumberProps,
   NumberTickerProps,
 } from "./components/number";
@@ -342,6 +387,11 @@ export type {
   SlideButtonState,
 } from "./components/slide-button";
 export { SlideButton } from "./components/slide-button";
+export type {
+  StarRatingLabels,
+  StarRatingProps,
+} from "./components/star-rating";
+export { StarRating, starRatingLabels } from "./components/star-rating";
 export type {
   StreamingResponseFeedback,
   StreamingResponseProps,
@@ -413,6 +463,12 @@ export type {
   ToolResultStatus,
 } from "./components/tool-result";
 export { ToolResult, ToolResultOutput } from "./components/tool-result";
+export type {
+  UpvoteButtonLabels,
+  UpvoteButtonOrientation,
+  UpvoteButtonProps,
+} from "./components/upvote-button";
+export { UpvoteButton, upvoteButtonLabels } from "./components/upvote-button";
 export type { VoiceOrbProps } from "./components/voice-orb";
 export { VoiceOrb } from "./components/voice-orb";
 export type {
