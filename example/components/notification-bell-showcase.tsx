@@ -2,19 +2,14 @@ import * as Haptics from "expo-haptics";
 import { useState } from "react";
 import { Platform, View } from "react-native";
 import { Button, NotificationBell } from "../../src";
-import { DemoSection, DemoStatus } from "./demo";
+import { DemoSection } from "./demo";
 
 const haptics = Platform.OS !== "web";
 
 export function NotificationBellShowcase() {
   const [count, setCount] = useState(0);
   return (
-    <DemoSection title="Unread">
-      <DemoStatus>
-        {count === 0
-          ? "All caught up. Send one to ring the bell."
-          : `${count} unread. Tap the bell to read them.`}
-      </DemoStatus>
+    <DemoSection className="items-center">
       <View className="flex-row items-center gap-4">
         <NotificationBell
           count={count}
@@ -35,7 +30,7 @@ export function NotificationBellShowcase() {
             }
           }}
         >
-          Send a notification
+          Notify
         </Button>
       </View>
     </DemoSection>
