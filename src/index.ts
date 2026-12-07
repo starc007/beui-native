@@ -415,5 +415,18 @@ export type {
 export { ToolResult, ToolResultOutput } from "./components/tool-result";
 export type { VoiceOrbProps } from "./components/voice-orb";
 export { VoiceOrb } from "./components/voice-orb";
+export type {
+  DateWheelPickerLabels,
+  DateWheelPickerProps,
+  WheelPickerOption,
+  WheelPickerProps,
+} from "./components/wheel-picker";
+export {
+  DateWheelPicker,
+  dateWheelPickerLabels,
+  WheelPicker,
+  wheelOptionLabel,
+  wheelOptionValue,
+} from "./components/wheel-picker";
 export type { IconProps, IconSource } from "./primitives/render-icon";
 export { motion } from "./styles/motion";
