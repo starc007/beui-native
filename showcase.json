@@ -507,6 +507,199 @@
       }
     },
     {
+      "slug": "like-button",
+      "title": "Like Button",
+      "description": "A heart that blooms, throws sparks and rolls its count.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/like-button/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/like-button",
+      "files": [
+        "src/components/like-button/index.ts",
+        "src/components/like-button/like-button.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/roll-text.tsx",
+        "src/primitives/spark-burst.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/like-button?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "like-button-light.mp4",
+        "dark": "like-button-dark.mp4"
+      }
+    },
+    {
+      "slug": "bookmark-button",
+      "title": "Bookmark Button",
+      "description": "A ribbon that drops into the bookmark with a check.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/bookmark-button/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/bookmark-button",
+      "files": [
+        "src/components/bookmark-button/bookmark-button.tsx",
+        "src/components/bookmark-button/index.ts"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/drawn-path.tsx",
+        "src/primitives/roll-text.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/bookmark-button?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "bookmark-button-light.mp4",
+        "dark": "bookmark-button-dark.mp4"
+      }
+    },
+    {
+      "slug": "star-rating",
+      "title": "Star Rating",
+      "description": "Tap or drag; the stars fill in a wave and the last one pops.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/star-rating/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/star-rating",
+      "files": [
+        "src/components/star-rating/index.ts",
+        "src/components/star-rating/star-rating.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/spark-burst.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/star-rating?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "star-rating-light.mp4",
+        "dark": "star-rating-dark.mp4"
+      }
+    },
+    {
+      "slug": "copy-button",
+      "title": "Copy Button",
+      "description": "The copy icon gives way to a check that draws itself.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/copy-button/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/copy-button",
+      "files": [
+        "src/components/copy-button/copy-button.tsx",
+        "src/components/copy-button/index.ts"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/agent-icons.tsx",
+        "src/primitives/drawn-path.tsx",
+        "src/primitives/roll-text.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/copy-button?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "copy-button-light.mp4",
+        "dark": "copy-button-dark.mp4"
+      }
+    },
+    {
+      "slug": "follow-button",
+      "title": "Follow Button",
+      "description": "Closes into a spinner, checks, then opens into Following.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/follow-button/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/follow-button",
+      "files": [
+        "src/components/follow-button/follow-button.tsx",
+        "src/components/follow-button/index.ts"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/agent-icons.tsx",
+        "src/primitives/drawn-path.tsx",
+        "src/primitives/roll-text.tsx",
+        "src/primitives/spin-glyph.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/follow-button?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "follow-button-light.mp4",
+        "dark": "follow-button-dark.mp4"
+      }
+    },
+    {
+      "slug": "confetti",
+      "title": "Confetti",
+      "description": "Paper that pops, tumbles and drifts down, from one call.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/confetti/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/confetti",
+      "files": [
+        "src/components/confetti/confetti.tsx",
+        "src/components/confetti/index.ts"
+      ],
+      "shared": ["src/hooks/use-reduced-motion.ts"],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-screens",
+        "react-native-worklets",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/confetti?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "confetti-light.mp4",
+        "dark": "confetti-dark.mp4"
+      }
+    },
+    {
       "slug": "bouncy-accordion",
       "title": "Bouncy Accordion",
       "description": "FAQ rows that spring apart as they open.",

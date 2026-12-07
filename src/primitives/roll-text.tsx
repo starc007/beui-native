@@ -21,6 +21,7 @@ function Layer({
   height,
   className,
   lines,
+  sign,
 }: {
   text: string;
   appear: boolean;
@@ -29,6 +30,7 @@ function Layer({
   height: number;
   className: string;
   lines?: number;
+  sign: number;
 }) {
   const progress = useSharedValue(appear && !reduce ? 0 : 1);
 
@@ -44,9 +46,9 @@ function Layer({
     const p = progress.value;
     return {
       opacity: Math.max(0, Math.min(1, p <= 1 ? p : 2 - p)),
-      transform: [{ translateY: (1 - p) * height * TRAVEL }],
+      transform: [{ translateY: (1 - p) * height * TRAVEL * sign }],
     };
-  }, [height]);
+  }, [height, sign]);
 
   return (
     <Animated.View style={[styles.layer, style]}>
@@ -65,6 +67,8 @@ export type RollTextProps = {
   reduce: boolean;
   /** Lines before truncating. Defaults to 1; pass 0 to wrap freely. */
   numberOfLines?: number;
+  /** `down` brings the new text in from above, such as a count going down. Defaults to `up`. */
+  direction?: "up" | "down";
 };
 
 /**
@@ -77,6 +81,7 @@ export function RollText({
   className,
   reduce,
   numberOfLines = 1,
+  direction = "up",
 }: RollTextProps) {
   const lines = numberOfLines === 0 ? undefined : numberOfLines;
   const [height, setHeight] = useState(16);
@@ -105,6 +110,7 @@ export function RollText({
           height={height}
           className={className}
           lines={lines}
+          sign={direction === "down" ? -1 : 1}
         />
       ))}
     </View>

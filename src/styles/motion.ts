@@ -4,6 +4,8 @@ import { Easing, ReduceMotion } from "react-native-reanimated";
 
 export const EASE_OUT = Easing.bezier(0.16, 1, 0.3, 1);
 export const EASE_IN_OUT = Easing.bezier(0.77, 0, 0.175, 1);
+/** Accelerating, for things that lift or fall away. */
+export const EASE_IN = Easing.bezier(0.55, 0, 1, 0.45);
 
 /** Press feedback on buttons and other tappable surfaces. */
 export const SPRING_PRESS = {

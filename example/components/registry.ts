@@ -4,6 +4,7 @@ import { AgentActivityShowcase } from "./agent-activity-showcase";
 import { AlertShowcase } from "./alert-showcase";
 import { ApprovalCardShowcase } from "./approval-card-showcase";
 import { BadgeShowcase } from "./badge-showcase";
+import { BookmarkButtonShowcase } from "./bookmark-button-showcase";
 import { BottomSheetShowcase } from "./bottom-sheet-showcase";
 import { ButtonShowcase } from "./button-showcase";
 import { CardShowcase } from "./card-showcase";
@@ -11,11 +12,15 @@ import { CheckboxShowcase } from "./checkbox-showcase";
 import { CitationsShowcase } from "./citations-showcase";
 import { CodeBlockShowcase } from "./code-block-showcase";
 import { ColorPickerShowcase } from "./color-picker-showcase";
+import { ConfettiShowcase } from "./confetti-showcase";
+import { CopyButtonShowcase } from "./copy-button-showcase";
 import { ExpandableShowcase } from "./expandable-showcase";
 import { FileDiffShowcase } from "./file-diff-showcase";
+import { FollowButtonShowcase } from "./follow-button-showcase";
 import { ImageGenerationShowcase } from "./image-generation-showcase";
 import { InputShowcase } from "./input-showcase";
 import { KeypadShowcase } from "./keypad-showcase";
+import { LikeButtonShowcase } from "./like-button-showcase";
 import { LoaderShowcase } from "./loader-showcase";
 import { LoadingStatesShowcase } from "./loading-states-showcase";
 import { MenuShowcase } from "./menu-showcase";
@@ -31,6 +36,7 @@ import { RadioShowcase } from "./radio-showcase";
 import { RangeSliderShowcase } from "./range-slider-showcase";
 import { SelectShowcase } from "./select-showcase";
 import { SlideButtonShowcase } from "./slide-button-showcase";
+import { StarRatingShowcase } from "./star-rating-showcase";
 import { StreamingResponseShowcase } from "./streaming-response-showcase";
 import { SwipeShowcase } from "./swipe-showcase";
 import { SwitchShowcase } from "./switch-showcase";
@@ -173,6 +179,49 @@ export const groups: ComponentGroup[] = [
         title: "Switch",
         description: "A weighty thumb that squishes and stretches.",
         Showcase: SwitchShowcase,
+      },
+    ],
+  },
+  {
+    title: "Micro-interactions",
+    items: [
+      {
+        slug: "like-button",
+        title: "Like Button",
+        description: "A heart that blooms, throws sparks and rolls its count.",
+        Showcase: LikeButtonShowcase,
+      },
+      {
+        slug: "bookmark-button",
+        title: "Bookmark Button",
+        description: "A ribbon that drops into the bookmark with a check.",
+        Showcase: BookmarkButtonShowcase,
+      },
+      {
+        slug: "star-rating",
+        title: "Star Rating",
+        description:
+          "Tap or drag; the stars fill in a wave and the last one pops.",
+        Showcase: StarRatingShowcase,
+      },
+      {
+        slug: "copy-button",
+        title: "Copy Button",
+        description: "The copy icon gives way to a check that draws itself.",
+        Showcase: CopyButtonShowcase,
+      },
+      {
+        slug: "follow-button",
+        title: "Follow Button",
+        description:
+          "Closes into a spinner, checks, then opens into Following.",
+        Showcase: FollowButtonShowcase,
+      },
+      {
+        slug: "confetti",
+        title: "Confetti",
+        description: "Paper that pops, tumbles and drifts down, from one call.",
+        Showcase: ConfettiShowcase,
       },
     ],
   },
