@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import { AccordionShowcase } from "./accordion-showcase";
+import { AddToCartShowcase } from "./add-to-cart-showcase";
 import { AgentActivityShowcase } from "./agent-activity-showcase";
 import { AlertShowcase } from "./alert-showcase";
 import { ApprovalCardShowcase } from "./approval-card-showcase";
@@ -23,12 +24,15 @@ import { KeypadShowcase } from "./keypad-showcase";
 import { LikeButtonShowcase } from "./like-button-showcase";
 import { LoaderShowcase } from "./loader-showcase";
 import { LoadingStatesShowcase } from "./loading-states-showcase";
+import { LockToggleShowcase } from "./lock-toggle-showcase";
 import { MenuShowcase } from "./menu-showcase";
 import { MessageBubbleShowcase } from "./message-bubble-showcase";
 import { MessageScrollerShowcase } from "./message-scroller-showcase";
 import { MessageShowcase } from "./message-showcase";
 import { MorphingModalShowcase } from "./morphing-modal-showcase";
 import { MultiSelectShowcase } from "./multi-select-showcase";
+import { MuteToggleShowcase } from "./mute-toggle-showcase";
+import { NotificationBellShowcase } from "./notification-bell-showcase";
 import { NumberShowcase } from "./number-showcase";
 import { OTPShowcase } from "./otp-showcase";
 import { PromptInputShowcase } from "./prompt-input-showcase";
@@ -46,6 +50,7 @@ import { ToastShowcase } from "./toast-showcase";
 import { TodoListShowcase } from "./todo-list-showcase";
 import { ToolApprovalShowcase } from "./tool-approval-showcase";
 import { ToolResultShowcase } from "./tool-result-showcase";
+import { UpvoteButtonShowcase } from "./upvote-button-showcase";
 import { VoiceOrbShowcase } from "./voice-orb-showcase";
 import { WheelPickerShowcase } from "./wheel-picker-showcase";
 
@@ -222,6 +227,38 @@ export const groups: ComponentGroup[] = [
         title: "Confetti",
         description: "Paper that pops, tumbles and drifts down, from one call.",
         Showcase: ConfettiShowcase,
+      },
+      {
+        slug: "upvote-button",
+        title: "Upvote Button",
+        description:
+          "Fills from the bottom as the arrow shoots out and a +1 floats.",
+        Showcase: UpvoteButtonShowcase,
+      },
+      {
+        slug: "notification-bell",
+        title: "Notification Bell",
+        description:
+          "Swings with ring waves; the badge pops, bumps and tucks away.",
+        Showcase: NotificationBellShowcase,
+      },
+      {
+        slug: "lock-toggle",
+        title: "Lock Toggle",
+        description: "The shackle drops home with a knock and the key turns.",
+        Showcase: LockToggleShowcase,
+      },
+      {
+        slug: "mute-toggle",
+        title: "Mute Toggle",
+        description: "Waves fold into the speaker and a slash cuts through.",
+        Showcase: MuteToggleShowcase,
+      },
+      {
+        slug: "add-to-cart",
+        title: "Add to Cart",
+        description: "A button that opens into a stepper with a rolling count.",
+        Showcase: AddToCartShowcase,
       },
     ],
   },

@@ -700,6 +700,164 @@
       }
     },
     {
+      "slug": "upvote-button",
+      "title": "Upvote Button",
+      "description": "Fills from the bottom as the arrow shoots out and a +1 floats.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/upvote-button/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/upvote-button",
+      "files": [
+        "src/components/upvote-button/index.ts",
+        "src/components/upvote-button/upvote-button.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/roll-text.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/upvote-button?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "upvote-button-light.mp4",
+        "dark": "upvote-button-dark.mp4"
+      }
+    },
+    {
+      "slug": "notification-bell",
+      "title": "Notification Bell",
+      "description": "Swings with ring waves; the badge pops, bumps and tucks away.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/notification-bell/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/notification-bell",
+      "files": [
+        "src/components/notification-bell/index.ts",
+        "src/components/notification-bell/notification-bell.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/roll-text.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/notification-bell?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "notification-bell-light.mp4",
+        "dark": "notification-bell-dark.mp4"
+      }
+    },
+    {
+      "slug": "lock-toggle",
+      "title": "Lock Toggle",
+      "description": "The shackle drops home with a knock and the key turns.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/lock-toggle/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/lock-toggle",
+      "files": [
+        "src/components/lock-toggle/index.ts",
+        "src/components/lock-toggle/lock-toggle.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/roll-text.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/lock-toggle?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "lock-toggle-light.mp4",
+        "dark": "lock-toggle-dark.mp4"
+      }
+    },
+    {
+      "slug": "mute-toggle",
+      "title": "Mute Toggle",
+      "description": "Waves fold into the speaker and a slash cuts through.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/mute-toggle/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/mute-toggle",
+      "files": [
+        "src/components/mute-toggle/index.ts",
+        "src/components/mute-toggle/mute-toggle.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/drawn-path.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/mute-toggle?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "mute-toggle-light.mp4",
+        "dark": "mute-toggle-dark.mp4"
+      }
+    },
+    {
+      "slug": "add-to-cart",
+      "title": "Add to Cart",
+      "description": "A button that opens into a stepper with a rolling count.",
+      "group": "Micro-interactions",
+      "variants": 1,
+      "readme": "src/components/add-to-cart/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/add-to-cart",
+      "files": [
+        "src/components/add-to-cart/add-to-cart.tsx",
+        "src/components/add-to-cart/index.ts"
+      ],
+      "shared": [
+        "src/hooks/use-presence.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/roll-text.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/add-to-cart?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "add-to-cart-light.mp4",
+        "dark": "add-to-cart-dark.mp4"
+      }
+    },
+    {
       "slug": "bouncy-accordion",
       "title": "Bouncy Accordion",
       "description": "FAQ rows that spring apart as they open.",

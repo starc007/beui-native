@@ -1,3 +1,5 @@
+export type { AddToCartLabels, AddToCartProps } from "./components/add-to-cart";
+export { AddToCart, addToCartLabels } from "./components/add-to-cart";
 export type {
   AgentActivityContentType,
   AgentActivityItem,
@@ -226,6 +228,11 @@ export {
   ThinkingShimmer,
 } from "./components/loading-states";
 export type {
+  LockToggleLabels,
+  LockToggleProps,
+} from "./components/lock-toggle";
+export { LockToggle, lockToggleLabels } from "./components/lock-toggle";
+export type {
   MenuCheckboxItemProps,
   MenuContentProps,
   MenuItemProps,
@@ -323,6 +330,19 @@ export {
   MultiSelectTrigger,
   MultiSelectValue,
 } from "./components/multi-select";
+export type {
+  MuteToggleLabels,
+  MuteToggleProps,
+} from "./components/mute-toggle";
+export { MuteToggle, muteToggleLabels } from "./components/mute-toggle";
+export type {
+  NotificationBellLabels,
+  NotificationBellProps,
+} from "./components/notification-bell";
+export {
+  NotificationBell,
+  notificationBellLabels,
+} from "./components/notification-bell";
 export type {
   AnimatedNumberProps,
   NumberTickerProps,
@@ -443,6 +463,12 @@ export type {
   ToolResultStatus,
 } from "./components/tool-result";
 export { ToolResult, ToolResultOutput } from "./components/tool-result";
+export type {
+  UpvoteButtonLabels,
+  UpvoteButtonOrientation,
+  UpvoteButtonProps,
+} from "./components/upvote-button";
+export { UpvoteButton, upvoteButtonLabels } from "./components/upvote-button";
 export type { VoiceOrbProps } from "./components/voice-orb";
 export { VoiceOrb } from "./components/voice-orb";
 export type {
