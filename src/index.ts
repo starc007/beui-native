@@ -46,6 +46,20 @@ export type {
 } from "./components/approval-card";
 export { ApprovalCard } from "./components/approval-card";
 export type {
+  BottomSheetHeaderProps,
+  BottomSheetLabels,
+  BottomSheetProps,
+  BottomSheetScrollViewProps,
+  BottomSheetSnapPoint,
+} from "./components/bottom-sheet";
+export {
+  BottomSheet,
+  BottomSheetHeader,
+  BottomSheetScrollView,
+  bottomSheetLabels,
+  useBottomSheet,
+} from "./components/bottom-sheet";
+export type {
   BouncyAccordionClassNames,
   BouncyAccordionItem,
   BouncyAccordionProps,
