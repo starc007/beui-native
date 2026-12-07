@@ -4,6 +4,7 @@ import { AgentActivityShowcase } from "./agent-activity-showcase";
 import { AlertShowcase } from "./alert-showcase";
 import { ApprovalCardShowcase } from "./approval-card-showcase";
 import { BadgeShowcase } from "./badge-showcase";
+import { BottomSheetShowcase } from "./bottom-sheet-showcase";
 import { ButtonShowcase } from "./button-showcase";
 import { CardShowcase } from "./card-showcase";
 import { CheckboxShowcase } from "./checkbox-showcase";
@@ -234,6 +235,13 @@ export const groups: ComponentGroup[] = [
         description:
           "A card that springs to the size of each view you open in it.",
         Showcase: MorphingModalShowcase,
+      },
+      {
+        slug: "bottom-sheet",
+        title: "Bottom Sheet",
+        description:
+          "Rests at snap points or fits its content, and hands off to its list.",
+        Showcase: BottomSheetShowcase,
       },
       {
         slug: "toast",
