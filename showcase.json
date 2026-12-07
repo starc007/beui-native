@@ -460,6 +460,7 @@
       "description": "Rows on a drum that coast and settle, with a date picker.",
       "group": "Forms",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/wheel-picker/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/wheel-picker",
       "files": [
@@ -512,6 +513,7 @@
       "description": "A heart that blooms, throws sparks and rolls its count.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/like-button/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/like-button",
       "files": [
@@ -545,6 +547,7 @@
       "description": "A ribbon that drops into the bookmark with a check.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/bookmark-button/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/bookmark-button",
       "files": [
@@ -578,6 +581,7 @@
       "description": "Tap or drag; the stars fill in a wave and the last one pops.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/star-rating/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/star-rating",
       "files": [
@@ -609,6 +613,7 @@
       "description": "The copy icon gives way to a check that draws itself.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/copy-button/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/copy-button",
       "files": [
@@ -643,6 +648,7 @@
       "description": "Closes into a spinner, checks, then opens into Following.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/follow-button/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/follow-button",
       "files": [
@@ -678,6 +684,7 @@
       "description": "Paper that pops, tumbles and drifts down, from one call.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/confetti/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/confetti",
       "files": [
@@ -705,6 +712,7 @@
       "description": "Fills from the bottom as the arrow shoots out and a +1 floats.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/upvote-button/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/upvote-button",
       "files": [
@@ -737,6 +745,7 @@
       "description": "Swings with ring waves; the badge pops, bumps and tucks away.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/notification-bell/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/notification-bell",
       "files": [
@@ -769,6 +778,7 @@
       "description": "The shackle drops home with a knock and the key turns.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/lock-toggle/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/lock-toggle",
       "files": [
@@ -801,6 +811,7 @@
       "description": "Waves fold into the speaker and a slash cuts through.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/mute-toggle/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/mute-toggle",
       "files": [
@@ -832,6 +843,7 @@
       "description": "A button that opens into a stepper with a rolling count.",
       "group": "Micro-interactions",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/add-to-cart/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/add-to-cart",
       "files": [
@@ -1131,6 +1143,7 @@
       "description": "Rests at snap points or fits its content, and hands off to its list.",
       "group": "Motion",
       "variants": 1,
+      "launchedAt": "2026-12-07",
       "readme": "src/components/bottom-sheet/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/bottom-sheet",
       "files": [

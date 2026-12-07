@@ -174,6 +174,7 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "wheel-picker",
+        launchedAt: "2026-12-07",
         title: "Wheel Picker",
         description:
           "Rows on a drum that coast and settle, with a date picker.",
@@ -192,18 +193,21 @@ export const groups: ComponentGroup[] = [
     items: [
       {
         slug: "like-button",
+        launchedAt: "2026-12-07",
         title: "Like Button",
         description: "A heart that blooms, throws sparks and rolls its count.",
         Showcase: LikeButtonShowcase,
       },
       {
         slug: "bookmark-button",
+        launchedAt: "2026-12-07",
         title: "Bookmark Button",
         description: "A ribbon that drops into the bookmark with a check.",
         Showcase: BookmarkButtonShowcase,
       },
       {
         slug: "star-rating",
+        launchedAt: "2026-12-07",
         title: "Star Rating",
         description:
           "Tap or drag; the stars fill in a wave and the last one pops.",
@@ -211,12 +215,14 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "copy-button",
+        launchedAt: "2026-12-07",
         title: "Copy Button",
         description: "The copy icon gives way to a check that draws itself.",
         Showcase: CopyButtonShowcase,
       },
       {
         slug: "follow-button",
+        launchedAt: "2026-12-07",
         title: "Follow Button",
         description:
           "Closes into a spinner, checks, then opens into Following.",
@@ -224,12 +230,14 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "confetti",
+        launchedAt: "2026-12-07",
         title: "Confetti",
         description: "Paper that pops, tumbles and drifts down, from one call.",
         Showcase: ConfettiShowcase,
       },
       {
         slug: "upvote-button",
+        launchedAt: "2026-12-07",
         title: "Upvote Button",
         description:
           "Fills from the bottom as the arrow shoots out and a +1 floats.",
@@ -237,6 +245,7 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "notification-bell",
+        launchedAt: "2026-12-07",
         title: "Notification Bell",
         description:
           "Swings with ring waves; the badge pops, bumps and tucks away.",
@@ -244,18 +253,21 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "lock-toggle",
+        launchedAt: "2026-12-07",
         title: "Lock Toggle",
         description: "The shackle drops home with a knock and the key turns.",
         Showcase: LockToggleShowcase,
       },
       {
         slug: "mute-toggle",
+        launchedAt: "2026-12-07",
         title: "Mute Toggle",
         description: "Waves fold into the speaker and a slash cuts through.",
         Showcase: MuteToggleShowcase,
       },
       {
         slug: "add-to-cart",
+        launchedAt: "2026-12-07",
         title: "Add to Cart",
         description: "A button that opens into a stepper with a rolling count.",
         Showcase: AddToCartShowcase,
@@ -332,6 +344,7 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "bottom-sheet",
+        launchedAt: "2026-12-07",
         title: "Bottom Sheet",
         description:
           "Rests at snap points or fits its content, and hands off to its list.",
