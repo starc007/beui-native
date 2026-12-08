@@ -167,10 +167,13 @@ export function MessageScroller({
 
   const settle = (released: boolean) => {
     const { offset, content, viewport } = metrics.current;
-    const near = content - offset - viewport <= followThreshold;
+    const gap = content - offset - viewport;
+    const near = gap <= followThreshold;
     setFollowing(near);
-    // Catch up on anything that arrived while the finger held the list.
-    if (near && released)
+    // Catch up on anything that arrived while the finger held the list. Not
+    // when already at the end or bouncing past it: an animated scroll there
+    // keeps running and pulls against the next drag.
+    if (near && released && gap > 1)
       scrollRef.current?.scrollToEnd({ animated: smooth && !reduce });
   };
 
