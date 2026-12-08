@@ -15,6 +15,7 @@ import { CodeBlockShowcase } from "./code-block-showcase";
 import { ColorPickerShowcase } from "./color-picker-showcase";
 import { ConfettiShowcase } from "./confetti-showcase";
 import { CopyButtonShowcase } from "./copy-button-showcase";
+import { DonutShowcase } from "./donut-showcase";
 import { ExpandableShowcase } from "./expandable-showcase";
 import { FileDiffShowcase } from "./file-diff-showcase";
 import { FollowButtonShowcase } from "./follow-button-showcase";
@@ -22,6 +23,7 @@ import { ImageGenerationShowcase } from "./image-generation-showcase";
 import { InputShowcase } from "./input-showcase";
 import { KeypadShowcase } from "./keypad-showcase";
 import { LikeButtonShowcase } from "./like-button-showcase";
+import { LineChartShowcase } from "./line-chart-showcase";
 import { LoaderShowcase } from "./loader-showcase";
 import { LoadingStatesShowcase } from "./loading-states-showcase";
 import { LockToggleShowcase } from "./lock-toggle-showcase";
@@ -40,6 +42,7 @@ import { RadioShowcase } from "./radio-showcase";
 import { RangeSliderShowcase } from "./range-slider-showcase";
 import { SelectShowcase } from "./select-showcase";
 import { SlideButtonShowcase } from "./slide-button-showcase";
+import { SparklineShowcase } from "./sparkline-showcase";
 import { StarRatingShowcase } from "./star-rating-showcase";
 import { StreamingResponseShowcase } from "./streaming-response-showcase";
 import { SwipeShowcase } from "./swipe-showcase";
@@ -295,6 +298,29 @@ export const groups: ComponentGroup[] = [
         title: "Swipeable List",
         description: "Rows that swipe to reveal actions.",
         Showcase: SwipeShowcase,
+      },
+    ],
+  },
+  {
+    title: "Charts",
+    items: [
+      {
+        slug: "line-chart",
+        title: "Line Chart",
+        description: "Draws itself in; drag to scrub point by point.",
+        Showcase: LineChartShowcase,
+      },
+      {
+        slug: "sparkline",
+        title: "Sparkline",
+        description: "A small trend that draws in and morphs to new values.",
+        Showcase: SparklineShowcase,
+      },
+      {
+        slug: "donut",
+        title: "Donut",
+        description: "A ring that sweeps in; tap a segment to lift it out.",
+        Showcase: DonutShowcase,
       },
     ],
   },

@@ -165,6 +165,12 @@ export type {
 } from "./components/copy-button";
 export { CopyButton, copyButtonLabels } from "./components/copy-button";
 export type {
+  DonutLabels,
+  DonutProps,
+  DonutSegment,
+} from "./components/donut";
+export { Donut, donutLabels } from "./components/donut";
+export type {
   ExpandableButtonProps,
   ExpandableChipProps,
 } from "./components/expandable-control";
@@ -214,6 +220,11 @@ export type {
   LikeButtonProps,
 } from "./components/like-button";
 export { LikeButton, likeButtonLabels } from "./components/like-button";
+export type {
+  LineChartLabels,
+  LineChartProps,
+} from "./components/line-chart";
+export { LineChart, lineChartLabels } from "./components/line-chart";
 export type { LoaderProps, LoaderVariant } from "./components/loader";
 export { Loader } from "./components/loader";
 export type {
@@ -387,6 +398,11 @@ export type {
   SlideButtonState,
 } from "./components/slide-button";
 export { SlideButton } from "./components/slide-button";
+export type {
+  SparklineLabels,
+  SparklineProps,
+} from "./components/sparkline";
+export { Sparkline, sparklineLabels } from "./components/sparkline";
 export type {
   StarRatingLabels,
   StarRatingProps,

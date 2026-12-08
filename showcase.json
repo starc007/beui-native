@@ -958,6 +958,94 @@
       }
     },
     {
+      "slug": "line-chart",
+      "title": "Line Chart",
+      "description": "Draws itself in; drag to scrub point by point.",
+      "group": "Charts",
+      "variants": 1,
+      "readme": "src/components/line-chart/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/line-chart",
+      "files": [
+        "src/components/line-chart/index.ts",
+        "src/components/line-chart/line-chart.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/chart-path.ts",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "react-native-worklets",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/line-chart?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "line-chart-light.mp4",
+        "dark": "line-chart-dark.mp4"
+      }
+    },
+    {
+      "slug": "sparkline",
+      "title": "Sparkline",
+      "description": "A small trend that draws in and morphs to new values.",
+      "group": "Charts",
+      "variants": 1,
+      "readme": "src/components/sparkline/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/sparkline",
+      "files": [
+        "src/components/sparkline/index.ts",
+        "src/components/sparkline/sparkline.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/chart-path.ts",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/sparkline?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "sparkline-light.mp4",
+        "dark": "sparkline-dark.mp4"
+      }
+    },
+    {
+      "slug": "donut",
+      "title": "Donut",
+      "description": "A ring that sweeps in; tap a segment to lift it out.",
+      "group": "Charts",
+      "variants": 1,
+      "readme": "src/components/donut/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/donut",
+      "files": [
+        "src/components/donut/donut.tsx",
+        "src/components/donut/index.ts"
+      ],
+      "shared": ["src/hooks/use-reduced-motion.ts", "src/styles/motion.ts"],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-reanimated",
+        "react-native-svg",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/donut?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "donut-light.mp4",
+        "dark": "donut-dark.mp4"
+      }
+    },
+    {
       "slug": "number",
       "title": "Number Animation",
       "description": "Rolling tickers and count-ups.",

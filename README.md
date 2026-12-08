@@ -71,6 +71,10 @@ Each name opens the component's page on beui.dev, with a recording from iOS and 
 | [Bouncy Accordion](https://beui.dev/react-native/bouncy-accordion) | FAQ rows that spring apart as they open. | [README](src/components/bouncy-accordion/README.md) |
 | [Tabs](https://beui.dev/react-native/tabs) | Pill, segment and underline tabs with a gliding indicator. | [README](src/components/tabs/README.md) |
 | [Swipeable List](https://beui.dev/react-native/swipeable-list) | Rows that swipe to reveal actions. | [README](src/components/swipeable-list/README.md) |
+| **Charts** | | |
+| [Line Chart](https://beui.dev/react-native/line-chart) | Draws itself in; drag to scrub point by point. | [README](src/components/line-chart/README.md) |
+| [Sparkline](https://beui.dev/react-native/sparkline) | A small trend that draws in and morphs to new values. | [README](src/components/sparkline/README.md) |
+| [Donut](https://beui.dev/react-native/donut) | A ring that sweeps in; tap a segment to lift it out. | [README](src/components/donut/README.md) |
 | **Motion and feedback** | | |
 | [Number Animation](https://beui.dev/react-native/number) | Rolling tickers and count-ups. | [README](src/components/number/README.md) |
 | [Text Animation](https://beui.dev/react-native/text-animation) | Reveals, sweeps, shimmers, cascades and scrambles. | [README](src/components/text-animation/README.md) |
