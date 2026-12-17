@@ -32,6 +32,7 @@ const [view, setView] = useState<"options" | "details" | null>(null);
 - `view` names the view to show; `null` closes the modal. Render the matching content as `children`.
 - When `view` changes, the old view fades and lifts away while the new one rises in, and the card springs to the new view's height.
 - A view that changes its own size, such as revealing more content, morphs the card too.
+- `overlay` draws over the whole card, clipped to its corners and taking no touches, for effects such as a glow or a success wave.
 - `MorphingModalHeader` puts a title and a close button at the top of a view. Give it `onBack` on views reached from another, and a back button appears before the title.
 
 ## Closing
