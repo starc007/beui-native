@@ -27,6 +27,7 @@ const [open, setOpen] = useState(false);
 
 - `snapPoints` lists the heights it rests at, smallest first, in points or as a percentage of the window (`"50%"`). It opens at `initialSnap` and reports each one it settles on through `onSnapChange`.
 - Without `snapPoints` it fits its content, up to the full height under `topInset`. When the content grows or shrinks while open, the top edge glides to the new height.
+- `floating` lifts it off the bottom edge into a card: 8 points from the sides and above `bottomInset`, with all four corners rounded. It suits short, focused sheets such as a share card or a payment step.
 - `useBottomSheet()` inside the sheet returns `close()` and `snapTo(index)` for your own controls.
 
 ## Dragging and scrolling
