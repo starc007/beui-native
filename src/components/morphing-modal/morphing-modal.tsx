@@ -92,6 +92,11 @@ export type MorphingModalProps = {
   dismissible?: boolean;
   /** Read by screen readers when the modal opens. */
   accessibilityLabel?: string;
+  /**
+   * Drawn over the whole card, clipped to its corners. Takes no touches: for
+   * effects such as a glow or a success wave.
+   */
+  overlay?: ReactNode;
   className?: string;
   /** Opens, morphs and closes without motion, independently of the system preference. */
   disableAnimation?: boolean;
@@ -111,6 +116,7 @@ export function MorphingModal({
   bottomInset = 0,
   dismissible = true,
   accessibilityLabel,
+  overlay,
   className = "",
   disableAnimation = false,
 }: MorphingModalProps) {
@@ -270,6 +276,11 @@ export function MorphingModal({
                 ))}
               </Animated.View>
             </ModalContext.Provider>
+            {overlay ? (
+              <View pointerEvents="none" style={styles.overlay}>
+                {overlay}
+              </View>
+            ) : null}
           </Animated.View>
         </GestureDetector>
       </View>
@@ -407,5 +418,6 @@ const styles = StyleSheet.create({
     overflow: "hidden",
   },
   clip: { overflow: "hidden" },
+  overlay: { position: "absolute", top: 0, right: 0, bottom: 0, left: 0 },
   view: { position: "absolute", top: 0, left: 0, right: 0, padding: 20 },
 });
