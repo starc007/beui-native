@@ -123,6 +123,34 @@ function FitDemo() {
   );
 }
 
+function FloatingDemo() {
+  const [open, setOpen] = useState(false);
+  return (
+    <DemoSection title="Floating">
+      <DemoStatus>
+        A card inset from the edges, with every corner rounded.
+      </DemoStatus>
+      <Button size="lg" className="self-center" onPress={() => setOpen(true)}>
+        Post options
+      </Button>
+      <BottomSheet
+        open={open}
+        onClose={() => setOpen(false)}
+        floating
+        bottomInset={BOTTOM}
+        accessibilityLabel="Post options"
+      >
+        <BottomSheetHeader title="Post options" />
+        <View className="gap-1 px-3 pb-3">
+          <ActionRow icon={LinkIcon} label="Copy link" />
+          <ActionRow icon={BookmarkIcon} label="Save" />
+          <ActionRow icon={FlagIcon} label="Report" destructive />
+        </View>
+      </BottomSheet>
+    </DemoSection>
+  );
+}
+
 function SnapDemo() {
   const [open, setOpen] = useState(false);
   const [snap, setSnap] = useState(-1);
@@ -261,6 +289,7 @@ export function BottomSheetShowcase() {
   return (
     <View className="gap-10">
       <FitDemo />
+      <FloatingDemo />
       <SnapDemo />
       <FooterDemo />
     </View>

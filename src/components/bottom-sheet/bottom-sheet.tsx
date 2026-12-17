@@ -61,6 +61,10 @@ const PROJECT = 0.12;
 /** The space kept above the sheet's tallest snap point, below `topInset`. */
 const TOP_GAP = 8;
 const OFFSCREEN = 100_000;
+/** A floating sheet's gap from the sides and the bottom inset. */
+const FLOAT_GAP = 8;
+/** A floating sheet's corners, all four. */
+const FLOAT_RADIUS = 32;
 
 export type BottomSheetSnapPoint = number | `${number}%`;
 
@@ -95,6 +99,12 @@ export type BottomSheetProps = {
   topInset?: number;
   /** The bottom safe-area inset, kept below the content or the footer. Default: 0. */
   bottomInset?: number;
+  /**
+   * Floats the sheet as a card: inset from the sides and above `bottomInset`,
+   * with all four corners rounded, instead of resting on the bottom edge.
+   * Default: false.
+   */
+  floating?: boolean;
   /** Whether a swipe down, a tap on the backdrop or the back button closes it. Default: true. */
   dismissible?: boolean;
   /** Pinned to the bottom of the visible sheet at every snap point, and above the keyboard. */
@@ -170,6 +180,7 @@ export function BottomSheet({
   onSnapChange,
   topInset = 0,
   bottomInset = 0,
+  floating = false,
   dismissible = true,
   footer,
   accessibilityLabel,
@@ -182,7 +193,9 @@ export function BottomSheet({
   const reduce = reducedMotion || disableAnimation;
   const text = { ...bottomSheetLabels, ...labels };
   const window = useWindowDimensions();
-  const maxHeight = Math.max(0, window.height - topInset - TOP_GAP);
+  // How far a floating sheet's bottom edge sits above the screen's.
+  const lifted = floating ? bottomInset + FLOAT_GAP : 0;
+  const maxHeight = Math.max(0, window.height - topInset - TOP_GAP - lifted);
   const fit = !snapPoints || snapPoints.length === 0;
   const snapKey = snapPoints?.join("|") ?? "";
   // snapKey stands in for the array.
@@ -221,8 +234,8 @@ export function BottomSheet({
   // Each snap point as an offset from the tallest, smallest sheet first.
   useEffect(() => {
     offsets.value = snapHeights.map((h) => height - h);
-    closed.value = height;
-  }, [closed, height, offsets, snapSignature]);
+    closed.value = height + lifted;
+  }, [closed, height, lifted, offsets, snapSignature]);
 
   const onSnapChangeRef = useRef(onSnapChange);
   onSnapChangeRef.current = onSnapChange;
@@ -266,7 +279,7 @@ export function BottomSheet({
       } else {
         shown.value = 1;
         resting.value = target;
-        if (y.value >= OFFSCREEN) y.value = height;
+        if (y.value >= OFFSCREEN) y.value = height + lifted;
         y.value = withSpring(target, SPRING_SHEET);
       }
       settle(openIndex);
@@ -446,9 +459,12 @@ export function BottomSheet({
   const windowHeight = window.height;
   // Rise with the keyboard, but never past the top inset.
   const raise = useDerivedValue(() => {
-    const room = Math.max(0, windowHeight - height + y.value - topInset);
+    const room = Math.max(
+      0,
+      windowHeight - height - lifted + y.value - topInset,
+    );
     return Math.min(lift.value, room);
-  }, [height, topInset, windowHeight]);
+  }, [height, lifted, topInset, windowHeight]);
   const sheetStyle = useAnimatedStyle(() => ({
     opacity: shown.value,
     transform: [{ translateY: y.value - raise.value }],
@@ -461,7 +477,9 @@ export function BottomSheet({
     ],
   }));
 
-  const bodyPadding = footer ? footerHeight : bottomInset;
+  // A floating sheet already sits above the inset.
+  const edgePadding = floating ? 0 : bottomInset;
+  const bodyPadding = footer ? footerHeight : edgePadding;
   const context = useMemo<SheetContextValue>(
     () => ({
       close,
@@ -520,8 +538,18 @@ export function BottomSheet({
             accessibilityLabel={accessibilityLabel}
             onAccessibilityEscape={dismissible ? close : undefined}
             onLayout={onSheetLayout}
-            style={[styles.sheet, fit ? { maxHeight } : { height }, sheetStyle]}
-            className={`border-x border-t border-border bg-background ${className}`}
+            style={[
+              styles.sheet,
+              floating && {
+                left: FLOAT_GAP,
+                right: FLOAT_GAP,
+                bottom: lifted,
+                borderRadius: FLOAT_RADIUS,
+              },
+              fit ? { maxHeight } : { height },
+              sheetStyle,
+            ]}
+            className={`${floating ? "border" : "border-x border-t"} border-border bg-background ${className}`}
           >
             <SheetContext.Provider value={context}>
               <View
@@ -558,7 +586,13 @@ export function BottomSheet({
                 }
                 style={[
                   styles.footer,
-                  { paddingBottom: bottomInset },
+                  floating
+                    ? {
+                        paddingBottom: 12,
+                        borderBottomLeftRadius: FLOAT_RADIUS,
+                        borderBottomRightRadius: FLOAT_RADIUS,
+                      }
+                    : { paddingBottom: edgePadding },
                   footerStyle,
                 ]}
                 className="border-t border-border bg-background px-4 pt-3"
@@ -566,11 +600,13 @@ export function BottomSheet({
                 {footer}
               </Animated.View>
             ) : null}
-            <View
-              pointerEvents="none"
-              style={styles.overdraw}
-              className="border-x border-border bg-background"
-            />
+            {floating ? null : (
+              <View
+                pointerEvents="none"
+                style={styles.overdraw}
+                className="border-x border-border bg-background"
+              />
+            )}
           </Animated.View>
         </GestureDetector>
       </View>
