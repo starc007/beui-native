@@ -45,20 +45,14 @@ function IconSlot({
         : withSpring(1, motion.swap);
   }, [exiting, progress, reduce]);
 
-  const slotStyle = useAnimatedStyle(
-    () => ({
-      // Width collapses with the icon so the row never pops in a single frame.
-      width: reduce ? (exiting ? 0 : slot) : Math.max(0, slot * progress.value),
-    }),
-    [exiting, reduce, slot],
-  );
-  const iconStyle = useAnimatedStyle(
-    () => ({
-      opacity: Math.min(1, Math.max(0, progress.value)),
-      transform: [{ scale: reduce ? 1 : 0.7 + 0.3 * progress.value }],
-    }),
-    [reduce],
-  );
+  const slotStyle = useAnimatedStyle(() => ({
+    // Width collapses with the icon so the row never pops in a single frame.
+    width: reduce ? (exiting ? 0 : slot) : Math.max(0, slot * progress.value),
+  }));
+  const iconStyle = useAnimatedStyle(() => ({
+    opacity: Math.min(1, Math.max(0, progress.value)),
+    transform: [{ scale: reduce ? 1 : 0.7 + 0.3 * progress.value }],
+  }));
 
   return (
     <Animated.View

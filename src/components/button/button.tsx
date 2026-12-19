@@ -153,14 +153,11 @@ export function ButtonRoot({
     if (!animate || disabled) scale.value = 1;
   }, [animate, disabled, scale]);
 
-  const animatedStyle = useAnimatedStyle(
-    () => ({
-      transform: [{ scale: scale.value }],
-      // Without scale, pressing still needs visible feedback.
-      opacity: disabled ? 0.5 : !animate && pressed.value ? 0.7 : 1,
-    }),
-    [animate, disabled],
-  );
+  const animatedStyle = useAnimatedStyle(() => ({
+    transform: [{ scale: scale.value }],
+    // Without scale, pressing still needs visible feedback.
+    opacity: disabled ? 0.5 : !animate && pressed.value ? 0.7 : 1,
+  }));
 
   const restScale = () => (hovered.value ? HOVER_SCALE : 1);
 

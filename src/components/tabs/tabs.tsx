@@ -690,13 +690,10 @@ export function TabsContent({
     progress.value = withTiming(1, CONTENT_FADE);
   }, [active, progress]);
 
-  const animatedStyle = useAnimatedStyle(
-    () => ({
-      opacity: progress.value,
-      transform: [{ translateY: animate ? 4 * (1 - progress.value) : 0 }],
-    }),
-    [animate],
-  );
+  const animatedStyle = useAnimatedStyle(() => ({
+    opacity: progress.value,
+    transform: [{ translateY: animate ? 4 * (1 - progress.value) : 0 }],
+  }));
 
   if (!active) return null;
   return (

@@ -133,7 +133,7 @@ export function Switch({
         { scale: 1 - 0.1 * press.value },
       ],
     };
-  }, [checked, direction, thumbSize, maxStretch, travel]);
+  });
 
   function toggle() {
     const next = !checked;

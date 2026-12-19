@@ -49,7 +49,7 @@ function SwapLayer({
       opacity: p <= 1 ? p : 2 - p,
       transform: [{ translateY: reduce ? 0 : (1 - p) * SWAP_DISTANCE }],
     };
-  }, [reduce]);
+  });
 
   return (
     <Animated.View style={[styles.layer, style]}>

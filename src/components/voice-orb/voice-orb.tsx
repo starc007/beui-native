@@ -179,14 +179,12 @@ export function VoiceOrb({
     (value) => {
       if (value !== null) target.value = animated ? level(value) : 0;
     },
-    [shared, animated],
   );
   useAnimatedReaction(
     () => target.value,
     (value) => {
       smooth.value = animated ? withSpring(value, SPRING_GLIDE) : 0;
     },
-    [animated],
   );
 
   useFrameCallback((frame) => {

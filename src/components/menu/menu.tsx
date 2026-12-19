@@ -913,7 +913,7 @@ export function MenuContent({
       opacity: Math.min(1, p * 1.8),
       transform: reduce ? [] : [{ scale: 0.55 + Math.max(0, p) * 0.45 }],
     };
-  }, [reduce]);
+  });
   const scrimStyle = useAnimatedStyle(() => ({
     opacity: Math.min(1, progress.value),
   }));

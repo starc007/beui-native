@@ -80,13 +80,10 @@ function ErrorMessage({
     progress.value = withTiming(exiting ? 0 : 1, MESSAGE_FADE);
   }, [exiting, progress]);
 
-  const animatedStyle = useAnimatedStyle(
-    () => ({
-      opacity: progress.value,
-      transform: [{ translateY: reduce ? 0 : -4 * (1 - progress.value) }],
-    }),
-    [reduce],
-  );
+  const animatedStyle = useAnimatedStyle(() => ({
+    opacity: progress.value,
+    transform: [{ translateY: reduce ? 0 : -4 * (1 - progress.value) }],
+  }));
 
   return (
     <Animated.View

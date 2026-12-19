@@ -67,7 +67,7 @@ function Cell({
     return reduce
       ? { opacity: 0.35 + p * 0.45 }
       : { opacity: 0.28 + p * 0.72, transform: [{ scale: 0.72 + p * 0.28 }] };
-  }, [reduce]);
+  });
 
   return (
     <Animated.View style={[styles.cell, { backgroundColor: color }, style]} />

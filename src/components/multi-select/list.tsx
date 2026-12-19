@@ -140,7 +140,7 @@ export function MultiSelectContent({
         { translateY: (isTop ? -GAP : GAP) * Math.min(1, Math.max(0, p)) },
       ],
     };
-  }, [height, isTop, reduce]);
+  });
 
   const position =
     anchor === null
