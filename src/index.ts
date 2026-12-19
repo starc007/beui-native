@@ -416,6 +416,14 @@ export type {
 export { StreamingResponse } from "./components/streaming-response";
 export { Surface } from "./components/surface";
 export type {
+  SwipeDeckDecision,
+  SwipeDeckItem,
+  SwipeDeckLabels,
+  SwipeDeckProps,
+  SwipeDirection,
+} from "./components/swipe-deck";
+export { SwipeDeck, swipeDeckLabels } from "./components/swipe-deck";
+export type {
   SwipeAction,
   SwipeActionTone,
   SwipeableListClassNames,
