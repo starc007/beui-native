@@ -42,6 +42,7 @@ import { RadioShowcase } from "./radio-showcase";
 import { RangeSliderShowcase } from "./range-slider-showcase";
 import { SelectShowcase } from "./select-showcase";
 import { SlideButtonShowcase } from "./slide-button-showcase";
+import { SortableListShowcase } from "./sortable-list-showcase";
 import { SparklineShowcase } from "./sparkline-showcase";
 import { StarRatingShowcase } from "./star-rating-showcase";
 import { StreamingResponseShowcase } from "./streaming-response-showcase";
@@ -305,6 +306,12 @@ export const groups: ComponentGroup[] = [
         title: "Swipe Deck",
         description: "A card stack you fling left or right, with undo.",
         Showcase: SwipeDeckShowcase,
+      },
+      {
+        slug: "sortable-stack",
+        title: "Sortable List",
+        description: "Long press a row and drag it to a new place.",
+        Showcase: SortableListShowcase,
       },
     ],
   },

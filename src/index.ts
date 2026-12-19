@@ -399,6 +399,12 @@ export type {
 } from "./components/slide-button";
 export { SlideButton } from "./components/slide-button";
 export type {
+  SortableListClassNames,
+  SortableListLabels,
+  SortableListProps,
+} from "./components/sortable-stack";
+export { SortableList, sortableListLabels } from "./components/sortable-stack";
+export type {
   SparklineLabels,
   SparklineProps,
 } from "./components/sparkline";
