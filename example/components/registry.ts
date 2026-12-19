@@ -4,6 +4,7 @@ import { AddToCartShowcase } from "./add-to-cart-showcase";
 import { AgentActivityShowcase } from "./agent-activity-showcase";
 import { AlertShowcase } from "./alert-showcase";
 import { ApprovalCardShowcase } from "./approval-card-showcase";
+import { AvatarGroupShowcase } from "./avatar-group-showcase";
 import { BadgeShowcase } from "./badge-showcase";
 import { BeforeAfterShowcase } from "./before-after-showcase";
 import { BookmarkButtonShowcase } from "./bookmark-button-showcase";
@@ -343,6 +344,14 @@ export const groups: ComponentGroup[] = [
   {
     title: "Motion",
     items: [
+      {
+        slug: "avatar-group",
+        title: "Avatar Group",
+        description:
+          "Overlapping avatars you hold to name, with everyone in a sheet.",
+        Showcase: AvatarGroupShowcase,
+        variants: 3,
+      },
       {
         slug: "image-viewer",
         title: "Image Viewer",
