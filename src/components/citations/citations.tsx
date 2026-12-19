@@ -174,7 +174,7 @@ function SourceCard({
       opacity: Math.min(1, p * 1.5),
       transform: reduce ? [] : [{ scale: 0.6 + p * 0.4 }],
     };
-  }, [reduce]);
+  });
 
   if (!present || !anchor) return null;
   const width = Math.min(CARD_WIDTH, window.width - EDGE * 2);

@@ -150,7 +150,7 @@ function SwapIcon({
       opacity: p <= 1 ? Math.min(1, p) : Math.max(0, 2 - p),
       transform: reduce ? [] : [{ translateY: (p - 1) * 3 }],
     };
-  }, [reduce]);
+  });
   return (
     <Animated.View style={[styles.layer, style]}>{children}</Animated.View>
   );
@@ -280,13 +280,10 @@ export function StreamingResponse({
 
   useEffect(() => () => clearTimeout(copiedTimer.current), []);
 
-  const barStyle = useAnimatedStyle(
-    () => ({
-      opacity: bar.value,
-      transform: [{ translateY: reduce ? 0 : (1 - bar.value) * 4 }],
-    }),
-    [reduce],
-  );
+  const barStyle = useAnimatedStyle(() => ({
+    opacity: bar.value,
+    transform: [{ translateY: reduce ? 0 : (1 - bar.value) * 4 }],
+  }));
 
   const copy = async () => {
     await onCopy?.();

@@ -96,7 +96,7 @@ function SwapIcon({
       opacity: Math.max(0, 1 - away),
       transform: reduce ? [] : [{ scale: 1 - away * 0.4 }],
     };
-  }, [reduce]);
+  });
   return (
     <Animated.View style={[styles.layer, style]}>{children}</Animated.View>
   );

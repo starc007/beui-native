@@ -102,14 +102,11 @@ export function Card({
     selection.value = animate ? withTiming(target, SELECT_FADE) : target;
   }, [animate, selected, selection]);
 
-  const pressStyle = useAnimatedStyle(
-    () => ({
-      transform: [{ scale: scale.value }],
-      // Without scale, pressing still needs visible feedback.
-      opacity: animate ? 1 : 1 - 0.15 * pressed.value,
-    }),
-    [animate],
-  );
+  const pressStyle = useAnimatedStyle(() => ({
+    transform: [{ scale: scale.value }],
+    // Without scale, pressing still needs visible feedback.
+    opacity: animate ? 1 : 1 - 0.15 * pressed.value,
+  }));
   const ringStyle = useAnimatedStyle(() => ({ opacity: selection.value }));
 
   const surface = `rounded-2xl border ${VARIANTS[variant]} ${ROOT_SIZES[size]} ${disabled ? "opacity-50" : ""} ${className}`;

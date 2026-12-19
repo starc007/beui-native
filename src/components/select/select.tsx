@@ -251,7 +251,7 @@ export function SelectTrigger({
           borderBottomLeftRadius: near,
           borderBottomRightRadius: near,
         };
-  }, [placement, reduce]);
+  });
   const chevronStyle = useAnimatedStyle(() => ({
     transform: [
       {
@@ -383,15 +383,12 @@ export function SelectContent({
       borderBottomLeftRadius: isTop ? near : RADIUS,
       borderBottomRightRadius: isTop ? near : RADIUS,
     };
-  }, [isTop, panelHeight, ready, reduce]);
+  });
 
-  const itemsStyle = useAnimatedStyle(
-    () => ({
-      opacity: itemsIn.value,
-      transform: [{ translateY: reduce ? 0 : -4 * (1 - itemsIn.value) }],
-    }),
-    [reduce],
-  );
+  const itemsStyle = useAnimatedStyle(() => ({
+    opacity: itemsIn.value,
+    transform: [{ translateY: reduce ? 0 : -4 * (1 - itemsIn.value) }],
+  }));
 
   const position =
     anchor === null

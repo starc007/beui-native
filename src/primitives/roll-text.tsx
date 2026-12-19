@@ -48,7 +48,7 @@ function Layer({
       opacity: Math.max(0, Math.min(1, p <= 1 ? p : 2 - p)),
       transform: [{ translateY: (1 - p) * height * TRAVEL * sign }],
     };
-  }, [height, sign]);
+  });
 
   return (
     <Animated.View style={[styles.layer, style]}>

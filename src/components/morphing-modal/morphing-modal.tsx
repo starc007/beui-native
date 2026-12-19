@@ -223,7 +223,7 @@ export function MorphingModal({
         { scale: 0.96 + 0.04 * Math.min(1, p) },
       ],
     };
-  }, [reduce, travel]);
+  });
   const sizeStyle = useAnimatedStyle(() => ({ height: height.value }));
   const scrimStyle = useAnimatedStyle(() => ({
     // The scrim lightens as the card is pulled away.
@@ -322,7 +322,7 @@ function ViewLayer({
       opacity: p,
       transform: [{ translateY: (1 - p) * offset }, { scale: 0.98 + 0.02 * p }],
     };
-  }, [exiting, reduce]);
+  });
 
   return (
     <Animated.View

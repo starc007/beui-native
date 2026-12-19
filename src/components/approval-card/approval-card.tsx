@@ -174,7 +174,7 @@ function QuestionLayer({
       // Arrives from the side you're heading toward; leaves out the other.
       transform: [{ translateX: reduce ? 0 : (1 - p) * SLIDE * direction }],
     };
-  }, [direction, reduce]);
+  });
   return (
     <Animated.View
       pointerEvents={exiting ? "none" : "auto"}

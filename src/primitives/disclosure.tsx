@@ -94,13 +94,10 @@ export function Disclosure({
         }
       : { height: height.value },
   );
-  const contentStyle = useAnimatedStyle(
-    () => ({
-      opacity: shown.value,
-      transform: [{ translateY: reduce ? 0 : (1 - shown.value) * -DROP }],
-    }),
-    [reduce],
-  );
+  const contentStyle = useAnimatedStyle(() => ({
+    opacity: shown.value,
+    transform: [{ translateY: reduce ? 0 : (1 - shown.value) * -DROP }],
+  }));
 
   return (
     <Animated.View

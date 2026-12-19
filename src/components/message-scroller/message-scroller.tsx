@@ -177,16 +177,13 @@ export function MessageScroller({
       scrollRef.current?.scrollToEnd({ animated: smooth && !reduce });
   };
 
-  const jumpStyle = useAnimatedStyle(
-    () => ({
-      opacity: jump.value,
-      transform: [
-        { translateY: reduce ? 0 : (1 - jump.value) * 12 },
-        { scale: (0.9 + jump.value * 0.1) * jumpPress.value },
-      ],
-    }),
-    [reduce],
-  );
+  const jumpStyle = useAnimatedStyle(() => ({
+    opacity: jump.value,
+    transform: [
+      { translateY: reduce ? 0 : (1 - jump.value) * 12 },
+      { scale: (0.9 + jump.value * 0.1) * jumpPress.value },
+    ],
+  }));
 
   return (
     <View style={styles.root} className={className}>

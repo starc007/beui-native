@@ -60,7 +60,7 @@ function Slide({
       opacity: Math.min(1, Math.max(0, p <= 1 ? p : 2 - p)),
       transform: [{ translateY: reduce ? 0 : (1 - p) * distance }],
     };
-  }, [distance, reduce]);
+  });
 
   return <Animated.View style={animatedStyle}>{children}</Animated.View>;
 }
