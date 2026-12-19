@@ -20,6 +20,7 @@ import { ExpandableShowcase } from "./expandable-showcase";
 import { FileDiffShowcase } from "./file-diff-showcase";
 import { FollowButtonShowcase } from "./follow-button-showcase";
 import { ImageGenerationShowcase } from "./image-generation-showcase";
+import { ImageViewerShowcase } from "./image-viewer-showcase";
 import { InputShowcase } from "./input-showcase";
 import { KeypadShowcase } from "./keypad-showcase";
 import { LikeButtonShowcase } from "./like-button-showcase";
@@ -341,6 +342,12 @@ export const groups: ComponentGroup[] = [
   {
     title: "Motion",
     items: [
+      {
+        slug: "image-viewer",
+        title: "Image Viewer",
+        description: "Photos that grow full screen, zoom and swipe away.",
+        Showcase: ImageViewerShowcase,
+      },
       {
         slug: "number",
         title: "Number Animation",
