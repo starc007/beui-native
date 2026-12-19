@@ -45,6 +45,7 @@ import { SlideButtonShowcase } from "./slide-button-showcase";
 import { SparklineShowcase } from "./sparkline-showcase";
 import { StarRatingShowcase } from "./star-rating-showcase";
 import { StreamingResponseShowcase } from "./streaming-response-showcase";
+import { SwipeDeckShowcase } from "./swipe-deck-showcase";
 import { SwipeShowcase } from "./swipe-showcase";
 import { SwitchShowcase } from "./switch-showcase";
 import { TabsShowcase } from "./tabs-showcase";
@@ -298,6 +299,12 @@ export const groups: ComponentGroup[] = [
         title: "Swipeable List",
         description: "Rows that swipe to reveal actions.",
         Showcase: SwipeShowcase,
+      },
+      {
+        slug: "swipe-deck",
+        title: "Swipe Deck",
+        description: "A card stack you fling left or right, with undo.",
+        Showcase: SwipeDeckShowcase,
       },
     ],
   },
