@@ -48,6 +48,18 @@ export type {
 } from "./components/approval-card";
 export { ApprovalCard } from "./components/approval-card";
 export type {
+  AvatarGroupLabels,
+  AvatarGroupMember,
+  AvatarGroupProps,
+  AvatarProps,
+  AvatarSize,
+} from "./components/avatar-group";
+export {
+  Avatar,
+  AvatarGroup,
+  avatarGroupLabels,
+} from "./components/avatar-group";
+export type {
   BookmarkButtonLabels,
   BookmarkButtonProps,
 } from "./components/bookmark-button";

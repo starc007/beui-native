@@ -1046,6 +1046,43 @@
       }
     },
     {
+      "slug": "avatar-group",
+      "title": "Avatar Group",
+      "description": "Overlapping avatars you hold to name, with everyone in a sheet.",
+      "group": "Motion",
+      "variants": 3,
+      "readme": "src/components/avatar-group/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/avatar-group",
+      "files": [
+        "src/components/avatar-group/avatar-group.tsx",
+        "src/components/avatar-group/index.ts"
+      ],
+      "shared": [
+        "src/components/bottom-sheet/bottom-sheet.tsx",
+        "src/components/bottom-sheet/index.ts",
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/agent-icons.tsx",
+        "src/primitives/overlay.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-screens",
+        "react-native-svg",
+        "react-native-worklets",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/avatar-group?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "avatar-group-light.mp4",
+        "dark": "avatar-group-dark.mp4"
+      }
+    },
+    {
       "slug": "number",
       "title": "Number Animation",
       "description": "Rolling tickers and count-ups.",
