@@ -1139,6 +1139,34 @@
       }
     },
     {
+      "slug": "before-after",
+      "title": "Before After",
+      "description": "Drag a divider to compare two images.",
+      "group": "Motion",
+      "variants": 2,
+      "readme": "src/components/before-after/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/before-after",
+      "files": [
+        "src/components/before-after/before-after.tsx",
+        "src/components/before-after/index.ts"
+      ],
+      "shared": ["src/hooks/use-reduced-motion.ts", "src/styles/motion.ts"],
+      "libraries": [
+        "@shopify/react-native-skia",
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "react-native-worklets"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/before-after?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "before-after-light.mp4",
+        "dark": "before-after-dark.mp4"
+      }
+    },
+    {
       "slug": "number",
       "title": "Number Animation",
       "description": "Rolling tickers and count-ups.",

@@ -48,6 +48,12 @@ export type {
 } from "./components/approval-card";
 export { ApprovalCard } from "./components/approval-card";
 export type {
+  BeforeAfterLabels,
+  BeforeAfterProps,
+  BeforeAfterSource,
+} from "./components/before-after";
+export { BeforeAfter, beforeAfterLabels } from "./components/before-after";
+export type {
   BookmarkButtonLabels,
   BookmarkButtonProps,
 } from "./components/bookmark-button";

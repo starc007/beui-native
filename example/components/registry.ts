@@ -5,6 +5,7 @@ import { AgentActivityShowcase } from "./agent-activity-showcase";
 import { AlertShowcase } from "./alert-showcase";
 import { ApprovalCardShowcase } from "./approval-card-showcase";
 import { BadgeShowcase } from "./badge-showcase";
+import { BeforeAfterShowcase } from "./before-after-showcase";
 import { BookmarkButtonShowcase } from "./bookmark-button-showcase";
 import { BottomSheetShowcase } from "./bottom-sheet-showcase";
 import { ButtonShowcase } from "./button-showcase";
@@ -347,6 +348,13 @@ export const groups: ComponentGroup[] = [
         title: "Image Viewer",
         description: "Photos that grow full screen, zoom and swipe away.",
         Showcase: ImageViewerShowcase,
+      },
+      {
+        slug: "before-after",
+        title: "Before After",
+        description: "Drag a divider to compare two images.",
+        Showcase: BeforeAfterShowcase,
+        variants: 2,
       },
       {
         slug: "number",
