@@ -958,6 +958,67 @@
       }
     },
     {
+      "slug": "swipe-deck",
+      "title": "Swipe Deck",
+      "description": "A card stack you fling left or right, with undo.",
+      "group": "Navigation and lists",
+      "variants": 1,
+      "readme": "src/components/swipe-deck/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/swipe-deck",
+      "files": [
+        "src/components/swipe-deck/index.ts",
+        "src/components/swipe-deck/swipe-deck.tsx"
+      ],
+      "shared": [
+        "src/hooks/use-press-scale.ts",
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/render-icon.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "react-native-worklets",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/swipe-deck?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "swipe-deck-light.mp4",
+        "dark": "swipe-deck-dark.mp4"
+      }
+    },
+    {
+      "slug": "sortable-stack",
+      "title": "Sortable List",
+      "description": "Long press a row and drag it to a new place.",
+      "group": "Navigation and lists",
+      "variants": 1,
+      "readme": "src/components/sortable-stack/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/sortable-stack",
+      "files": [
+        "src/components/sortable-stack/index.ts",
+        "src/components/sortable-stack/sortable-stack.tsx"
+      ],
+      "shared": ["src/hooks/use-reduced-motion.ts", "src/styles/motion.ts"],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "react-native-worklets",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/sortable-stack?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "sortable-stack-light.mp4",
+        "dark": "sortable-stack-dark.mp4"
+      }
+    },
+    {
       "slug": "line-chart",
       "title": "Line Chart",
       "description": "Draws itself in; drag to scrub point by point.",
@@ -1080,6 +1141,66 @@
       "clips": {
         "light": "avatar-group-light.mp4",
         "dark": "avatar-group-dark.mp4"
+      }
+    },
+    {
+      "slug": "image-viewer",
+      "title": "Image Viewer",
+      "description": "Photos that grow full screen, zoom and swipe away.",
+      "group": "Motion",
+      "variants": 1,
+      "readme": "src/components/image-viewer/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/image-viewer",
+      "files": [
+        "src/components/image-viewer/image-viewer.tsx",
+        "src/components/image-viewer/index.ts"
+      ],
+      "shared": [
+        "src/hooks/use-reduced-motion.ts",
+        "src/primitives/overlay.tsx",
+        "src/styles/motion.ts"
+      ],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-screens",
+        "react-native-svg",
+        "react-native-worklets"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/image-viewer?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "image-viewer-light.mp4",
+        "dark": "image-viewer-dark.mp4"
+      }
+    },
+    {
+      "slug": "before-after",
+      "title": "Before After",
+      "description": "Drag a divider to compare two images.",
+      "group": "Motion",
+      "variants": 2,
+      "readme": "src/components/before-after/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/before-after",
+      "files": [
+        "src/components/before-after/before-after.tsx",
+        "src/components/before-after/index.ts"
+      ],
+      "shared": ["src/hooks/use-reduced-motion.ts", "src/styles/motion.ts"],
+      "libraries": [
+        "@shopify/react-native-skia",
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "react-native-worklets"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/before-after?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "before-after-light.mp4",
+        "dark": "before-after-dark.mp4"
       }
     },
     {
