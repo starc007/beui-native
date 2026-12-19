@@ -958,6 +958,34 @@
       }
     },
     {
+      "slug": "sortable-stack",
+      "title": "Sortable List",
+      "description": "Long press a row and drag it to a new place.",
+      "group": "Navigation and lists",
+      "variants": 1,
+      "readme": "src/components/sortable-stack/README.md",
+      "source": "https://github.com/starc007/beui-native/tree/main/src/components/sortable-stack",
+      "files": [
+        "src/components/sortable-stack/index.ts",
+        "src/components/sortable-stack/sortable-stack.tsx"
+      ],
+      "shared": ["src/hooks/use-reduced-motion.ts", "src/styles/motion.ts"],
+      "libraries": [
+        "react",
+        "react-native",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-svg",
+        "react-native-worklets",
+        "uniwind"
+      ],
+      "expoGo": "exp://u.expo.dev/93a3a95c-6dc2-4adb-b57c-efbecf859f25/--/sortable-stack?runtime-version=exposdk%3A58.0.0&channel-name=production",
+      "clips": {
+        "light": "sortable-stack-light.mp4",
+        "dark": "sortable-stack-dark.mp4"
+      }
+    },
+    {
       "slug": "line-chart",
       "title": "Line Chart",
       "description": "Draws itself in; drag to scrub point by point.",
