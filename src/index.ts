@@ -405,6 +405,12 @@ export type {
 } from "./components/slide-button";
 export { SlideButton } from "./components/slide-button";
 export type {
+  SortableListClassNames,
+  SortableListLabels,
+  SortableListProps,
+} from "./components/sortable-stack";
+export { SortableList, sortableListLabels } from "./components/sortable-stack";
+export type {
   SparklineLabels,
   SparklineProps,
 } from "./components/sparkline";
@@ -421,6 +427,14 @@ export type {
 } from "./components/streaming-response";
 export { StreamingResponse } from "./components/streaming-response";
 export { Surface } from "./components/surface";
+export type {
+  SwipeDeckDecision,
+  SwipeDeckItem,
+  SwipeDeckLabels,
+  SwipeDeckProps,
+  SwipeDirection,
+} from "./components/swipe-deck";
+export { SwipeDeck, swipeDeckLabels } from "./components/swipe-deck";
 export type {
   SwipeAction,
   SwipeActionTone,
