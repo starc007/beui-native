@@ -195,6 +195,12 @@ export type {
   ImageGenerationStatus,
 } from "./components/image-generation";
 export { ImageGeneration } from "./components/image-generation";
+export type {
+  ImageViewerImage,
+  ImageViewerLabels,
+  ImageViewerProps,
+} from "./components/image-viewer";
+export { ImageViewer, imageViewerLabels } from "./components/image-viewer";
 export type { InputClassNames, InputProps } from "./components/input";
 export { Input } from "./components/input";
 export type {
