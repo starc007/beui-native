@@ -48,6 +48,24 @@ export type {
 } from "./components/approval-card";
 export { ApprovalCard } from "./components/approval-card";
 export type {
+  AvatarGroupLabels,
+  AvatarGroupMember,
+  AvatarGroupProps,
+  AvatarProps,
+  AvatarSize,
+} from "./components/avatar-group";
+export {
+  Avatar,
+  AvatarGroup,
+  avatarGroupLabels,
+} from "./components/avatar-group";
+export type {
+  BeforeAfterLabels,
+  BeforeAfterProps,
+  BeforeAfterSource,
+} from "./components/before-after";
+export { BeforeAfter, beforeAfterLabels } from "./components/before-after";
+export type {
   BookmarkButtonLabels,
   BookmarkButtonProps,
 } from "./components/bookmark-button";
@@ -195,6 +213,12 @@ export type {
   ImageGenerationStatus,
 } from "./components/image-generation";
 export { ImageGeneration } from "./components/image-generation";
+export type {
+  ImageViewerImage,
+  ImageViewerLabels,
+  ImageViewerProps,
+} from "./components/image-viewer";
+export { ImageViewer, imageViewerLabels } from "./components/image-viewer";
 export type { InputClassNames, InputProps } from "./components/input";
 export { Input } from "./components/input";
 export type {
@@ -399,6 +423,12 @@ export type {
 } from "./components/slide-button";
 export { SlideButton } from "./components/slide-button";
 export type {
+  SortableListClassNames,
+  SortableListLabels,
+  SortableListProps,
+} from "./components/sortable-stack";
+export { SortableList, sortableListLabels } from "./components/sortable-stack";
+export type {
   SparklineLabels,
   SparklineProps,
 } from "./components/sparkline";
@@ -415,6 +445,14 @@ export type {
 } from "./components/streaming-response";
 export { StreamingResponse } from "./components/streaming-response";
 export { Surface } from "./components/surface";
+export type {
+  SwipeDeckDecision,
+  SwipeDeckItem,
+  SwipeDeckLabels,
+  SwipeDeckProps,
+  SwipeDirection,
+} from "./components/swipe-deck";
+export { SwipeDeck, swipeDeckLabels } from "./components/swipe-deck";
 export type {
   SwipeAction,
   SwipeActionTone,
