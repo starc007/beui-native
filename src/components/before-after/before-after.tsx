@@ -1,4 +1,14 @@
-import { type ReactNode, useCallback, useEffect, useState } from "react";
+import {
+  Canvas,
+  Group,
+  rect,
+  rrect,
+  Skia,
+  Image as SkiaImage,
+  Path as SkiaPath,
+  useImage,
+} from "@shopify/react-native-skia";
+import { useCallback, useEffect, useState } from "react";
 import {
   type AccessibilityActionEvent,
   StyleSheet,
@@ -11,6 +21,8 @@ import Animated, {
   cancelAnimation,
   interpolate,
   useAnimatedStyle,
+  useDerivedValue,
+  useFrameCallback,
   useSharedValue,
   withDelay,
   withSequence,
@@ -38,11 +50,14 @@ export const beforeAfterLabels: BeforeAfterLabels = {
   valueText: "{value}% before",
 };
 
+/** A bundled image (`require(...)`), a URL, or `{ uri }`. */
+export type BeforeAfterSource = number | string | { uri: string };
+
 export type BeforeAfterProps = Omit<ViewProps, "children"> & {
-  /** Drawn left of the divider, usually an image filling the frame. */
-  before: ReactNode;
-  /** Drawn right of the divider, usually the same image after the change. */
-  after: ReactNode;
+  /** Drawn left of the divider, covering the frame. */
+  before: BeforeAfterSource;
+  /** Drawn right of the divider, usually the same picture after the change. */
+  after: BeforeAfterSource;
   /** Divider position as a percent of the width, 0 to 100 (controlled). */
   value?: number;
   /** Starting position when uncontrolled. Defaults to 50. */
@@ -85,6 +100,15 @@ const HANDLE_SIZE = 40;
 const CHEVRON_SPLIT = 2.5;
 // The handle stays this far inside the frame when the line reaches an edge.
 const HANDLE_INSET = 6;
+// Divider speed, in percent of the width per second, that reaches the full
+// bend, and how far the line's ends then trail its middle, as a share of
+// the height.
+const BEND_SPEED = 250;
+const BEND_MAX = 0.12;
+// The bend's spring: loose, so the line wobbles straight when it stops.
+const BEND_SPRING = { stiffness: 200, damping: 15, mass: 0.3 };
+// Matches the frame's rounded-2xl corners.
+const RADIUS = 16;
 
 /** Where the handle sits for a divider at `x`: kept whole inside the frame. */
 const handleCenter = (x: number, width: number) => {
@@ -97,6 +121,9 @@ const clamp = (value: number) => {
   "worklet";
   return Math.min(100, Math.max(0, value));
 };
+
+const uriOf = (source: BeforeAfterSource) =>
+  typeof source === "object" ? source.uri : source;
 
 function fill(template: string, values: Record<string, string | number>) {
   return template.replace(/\{(\w+)\}/g, (match, key: string) =>
@@ -135,8 +162,12 @@ export function BeforeAfter({
   const controlled = value !== undefined;
   const current = clamp(controlled ? value : internal);
 
+  const beforeImage = useImage(uriOf(before));
+  const afterImage = useImage(uriOf(after));
+
   const [frame, setFrame] = useState({ width: 0, height: 0 });
   const width = useSharedValue(0);
+  const height = useSharedValue(0);
   // Where the divider is drawn, as a percent. It runs ahead of `current`
   // during a drag and during the hint sweep.
   const position = useSharedValue(current);
@@ -149,6 +180,46 @@ export function BeforeAfter({
   const reported = useSharedValue(Math.round(current));
   const atEdge = useSharedValue(false);
   const hinting = useSharedValue(false);
+
+  // The line bends like a rope held at the handle: its middle follows the
+  // divider and its ends trail behind, more the faster it moves, then it
+  // wobbles straight when it stops. The speed is read from the drawn
+  // position each frame, so drags, glides and the hint sweep all bend it.
+  const bend = useSharedValue(0);
+  const bendVelocity = useSharedValue(0);
+  const lastPosition = useSharedValue(current);
+  useFrameCallback((frameInfo) => {
+    const dt = Math.min(0.05, (frameInfo.timeSincePreviousFrame ?? 16) / 1000);
+    if (dt <= 0) return;
+    const speed = (position.value - lastPosition.value) / dt;
+    lastPosition.value = position.value;
+    if (reduce) {
+      bend.value = 0;
+      bendVelocity.value = 0;
+      return;
+    }
+    const pull = Math.max(-1, Math.min(1, speed / BEND_SPEED));
+    if (
+      pull === 0 &&
+      Math.abs(bend.value) < 0.0005 &&
+      Math.abs(bendVelocity.value) < 0.0005
+    ) {
+      if (bend.value !== 0) bend.value = 0;
+      return;
+    }
+    // Semi-implicit Euler in small steps keeps the loose spring stable.
+    const { stiffness, damping, mass } = BEND_SPRING;
+    const steps = 4;
+    const h = dt / steps;
+    let x = bend.value;
+    let v = bendVelocity.value;
+    for (let i = 0; i < steps; i++) {
+      v += ((-stiffness * (x - pull) - damping * v) / mass) * h;
+      x += v * h;
+    }
+    bend.value = x;
+    bendVelocity.value = v;
+  });
 
   const commit = useCallback(
     (next: number) => {
@@ -275,20 +346,38 @@ export function BeforeAfter({
 
   const gesture = Gesture.Race(pan, tap);
 
-  // The before layer is clipped by sliding its frame left and its content
-  // back right by the same amount, so the cut needs no layout per frame and
-  // the two layers stay aligned at every position.
-  const clipStyle = useAnimatedStyle(() => ({
-    transform: [{ translateX: ((position.value - 100) / 100) * width.value }],
-  }));
-  const unclipStyle = useAnimatedStyle(() => ({
-    transform: [{ translateX: ((100 - position.value) / 100) * width.value }],
-  }));
+  // The before layer keeps its full size and is clipped along the line's
+  // curve, so the two layers stay aligned pixel for pixel. The control point
+  // sits past the middle by as much as the ends trail, so the curve passes
+  // exactly through the divider at half height, where the handle is.
+  const cut = useDerivedValue(() => {
+    const w = width.value;
+    const h = height.value;
+    const middle = (position.value / 100) * w;
+    const trail = bend.value * BEND_MAX * h;
+    return Skia.PathBuilder.Make()
+      .moveTo(0, 0)
+      .lineTo(middle - trail, 0)
+      .quadTo(middle + trail, h / 2, middle - trail, h)
+      .lineTo(0, h)
+      .close()
+      .detach();
+  });
+  const line = useDerivedValue(() => {
+    const h = height.value;
+    const middle = (position.value / 100) * width.value;
+    const trail = bend.value * BEND_MAX * h;
+    return Skia.PathBuilder.Make()
+      .moveTo(middle - trail, 0)
+      .quadTo(middle + trail, h / 2, middle - trail, h)
+      .detach();
+  });
+  // The line thickens while held.
+  const lineWidth = useDerivedValue(() => 2 + held.value * 1.5);
+  const edgeWidth = useDerivedValue(() => 4 + held.value * 1.5);
+
   const dividerStyle = useAnimatedStyle(() => ({
     transform: [{ translateX: (position.value / 100) * width.value }],
-  }));
-  const lineStyle = useAnimatedStyle(() => ({
-    transform: [{ scaleX: 1 + held.value * 0.75 }],
   }));
   const handleStyle = useAnimatedStyle(() => {
     const x = (position.value / 100) * width.value;
@@ -347,24 +436,62 @@ export function BeforeAfter({
         onLayout={(event) => {
           const { width: w, height: h } = event.nativeEvent.layout;
           width.value = w;
+          height.value = h;
           setFrame({ width: w, height: h });
           onLayout?.(event);
         }}
         className={`w-full overflow-hidden rounded-2xl bg-surface ${disabled ? "opacity-60" : ""} ${className}`}
         style={[{ aspectRatio }, style]}
       >
-        <View style={StyleSheet.absoluteFill}>{after}</View>
-        <Animated.View style={[styles.clip, clipStyle]}>
-          <Animated.View
-            style={[
-              styles.layer,
-              { width: frame.width, height: frame.height },
-              unclipStyle,
-            ]}
-          >
-            {before}
-          </Animated.View>
-        </Animated.View>
+        {frame.width > 0 ? (
+          <Canvas style={StyleSheet.absoluteFill} pointerEvents="none">
+            <Group
+              clip={rrect(
+                rect(0, 0, frame.width, frame.height),
+                RADIUS,
+                RADIUS,
+              )}
+            >
+              {afterImage ? (
+                <SkiaImage
+                  image={afterImage}
+                  x={0}
+                  y={0}
+                  width={frame.width}
+                  height={frame.height}
+                  fit="cover"
+                />
+              ) : null}
+              {beforeImage ? (
+                <Group clip={cut}>
+                  <SkiaImage
+                    image={beforeImage}
+                    x={0}
+                    y={0}
+                    width={frame.width}
+                    height={frame.height}
+                    fit="cover"
+                  />
+                </Group>
+              ) : null}
+              {/* A faint dark edge under the white line keeps it visible over white. */}
+              <SkiaPath
+                path={line}
+                style="stroke"
+                strokeWidth={edgeWidth}
+                strokeCap="square"
+                color="rgba(0,0,0,0.14)"
+              />
+              <SkiaPath
+                path={line}
+                style="stroke"
+                strokeWidth={lineWidth}
+                strokeCap="square"
+                color="#fff"
+              />
+            </Group>
+          </Canvas>
+        ) : null}
 
         {showLabels ? (
           <>
@@ -397,7 +524,6 @@ export function BeforeAfter({
           pointerEvents="none"
           style={[styles.divider, dividerStyle]}
         >
-          <Animated.View style={[styles.line, lineStyle]} />
           <Animated.View style={[styles.handle, handleStyle]}>
             <Animated.View style={leftChevron}>
               <Chevron direction="left" />
@@ -427,15 +553,6 @@ function Chevron({ direction }: { direction: "left" | "right" }) {
 }
 
 const styles = StyleSheet.create({
-  clip: {
-    position: "absolute",
-    top: 0,
-    right: 0,
-    bottom: 0,
-    left: 0,
-    overflow: "hidden",
-  },
-  layer: { position: "absolute", left: 0, top: 0 },
   chip: { position: "absolute", top: 12 },
   chipStart: { left: 12 },
   chipEnd: { right: 12 },
@@ -449,17 +566,6 @@ const styles = StyleSheet.create({
     width: 0,
     alignItems: "center",
     justifyContent: "center",
-  },
-  line: {
-    position: "absolute",
-    top: 0,
-    bottom: 0,
-    width: 2,
-    backgroundColor: "#fff",
-    // A faint dark edge keeps the line visible over white.
-    borderLeftWidth: StyleSheet.hairlineWidth,
-    borderRightWidth: StyleSheet.hairlineWidth,
-    borderColor: "rgba(0,0,0,0.14)",
   },
   handle: {
     width: HANDLE_SIZE,

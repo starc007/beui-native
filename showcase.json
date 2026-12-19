@@ -1059,6 +1059,7 @@
       ],
       "shared": ["src/hooks/use-reduced-motion.ts", "src/styles/motion.ts"],
       "libraries": [
+        "@shopify/react-native-skia",
         "react",
         "react-native",
         "react-native-gesture-handler",
