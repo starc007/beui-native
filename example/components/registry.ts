@@ -21,6 +21,7 @@ import { ExpandableShowcase } from "./expandable-showcase";
 import { FileDiffShowcase } from "./file-diff-showcase";
 import { FollowButtonShowcase } from "./follow-button-showcase";
 import { ImageGenerationShowcase } from "./image-generation-showcase";
+import { ImageViewerShowcase } from "./image-viewer-showcase";
 import { InputShowcase } from "./input-showcase";
 import { KeypadShowcase } from "./keypad-showcase";
 import { LikeButtonShowcase } from "./like-button-showcase";
@@ -43,9 +44,11 @@ import { RadioShowcase } from "./radio-showcase";
 import { RangeSliderShowcase } from "./range-slider-showcase";
 import { SelectShowcase } from "./select-showcase";
 import { SlideButtonShowcase } from "./slide-button-showcase";
+import { SortableListShowcase } from "./sortable-list-showcase";
 import { SparklineShowcase } from "./sparkline-showcase";
 import { StarRatingShowcase } from "./star-rating-showcase";
 import { StreamingResponseShowcase } from "./streaming-response-showcase";
+import { SwipeDeckShowcase } from "./swipe-deck-showcase";
 import { SwipeShowcase } from "./swipe-showcase";
 import { SwitchShowcase } from "./switch-showcase";
 import { TabsShowcase } from "./tabs-showcase";
@@ -300,6 +303,18 @@ export const groups: ComponentGroup[] = [
         description: "Rows that swipe to reveal actions.",
         Showcase: SwipeShowcase,
       },
+      {
+        slug: "swipe-deck",
+        title: "Swipe Deck",
+        description: "A card stack you fling left or right, with undo.",
+        Showcase: SwipeDeckShowcase,
+      },
+      {
+        slug: "sortable-stack",
+        title: "Sortable List",
+        description: "Long press a row and drag it to a new place.",
+        Showcase: SortableListShowcase,
+      },
     ],
   },
   {
@@ -328,6 +343,12 @@ export const groups: ComponentGroup[] = [
   {
     title: "Motion",
     items: [
+      {
+        slug: "image-viewer",
+        title: "Image Viewer",
+        description: "Photos that grow full screen, zoom and swipe away.",
+        Showcase: ImageViewerShowcase,
+      },
       {
         slug: "before-after",
         title: "Before After",
