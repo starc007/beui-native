@@ -306,12 +306,14 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "swipe-deck",
+        launchedAt: "2026-12-20",
         title: "Swipe Deck",
         description: "A card stack you fling left or right, with undo.",
         Showcase: SwipeDeckShowcase,
       },
       {
         slug: "sortable-stack",
+        launchedAt: "2026-12-20",
         title: "Sortable List",
         description: "Long press a row and drag it to a new place.",
         Showcase: SortableListShowcase,
@@ -323,18 +325,21 @@ export const groups: ComponentGroup[] = [
     items: [
       {
         slug: "line-chart",
+        launchedAt: "2026-12-20",
         title: "Line Chart",
         description: "Draws itself in; drag to scrub point by point.",
         Showcase: LineChartShowcase,
       },
       {
         slug: "sparkline",
+        launchedAt: "2026-12-20",
         title: "Sparkline",
         description: "A small trend that draws in and morphs to new values.",
         Showcase: SparklineShowcase,
       },
       {
         slug: "donut",
+        launchedAt: "2026-12-20",
         title: "Donut",
         description: "A ring that sweeps in; tap a segment to lift it out.",
         Showcase: DonutShowcase,
@@ -346,6 +351,7 @@ export const groups: ComponentGroup[] = [
     items: [
       {
         slug: "avatar-group",
+        launchedAt: "2026-12-20",
         title: "Avatar Group",
         description:
           "Overlapping avatars you hold to name, with everyone in a sheet.",
@@ -354,12 +360,14 @@ export const groups: ComponentGroup[] = [
       },
       {
         slug: "image-viewer",
+        launchedAt: "2026-12-20",
         title: "Image Viewer",
         description: "Photos that grow full screen, zoom and swipe away.",
         Showcase: ImageViewerShowcase,
       },
       {
         slug: "before-after",
+        launchedAt: "2026-12-20",
         title: "Before After",
         description: "Drag a divider to compare two images.",
         Showcase: BeforeAfterShowcase,

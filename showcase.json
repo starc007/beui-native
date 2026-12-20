@@ -963,6 +963,7 @@
       "description": "A card stack you fling left or right, with undo.",
       "group": "Navigation and lists",
       "variants": 1,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/swipe-deck/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/swipe-deck",
       "files": [
@@ -996,6 +997,7 @@
       "description": "Long press a row and drag it to a new place.",
       "group": "Navigation and lists",
       "variants": 1,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/sortable-stack/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/sortable-stack",
       "files": [
@@ -1024,6 +1026,7 @@
       "description": "Draws itself in; drag to scrub point by point.",
       "group": "Charts",
       "variants": 1,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/line-chart/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/line-chart",
       "files": [
@@ -1056,6 +1059,7 @@
       "description": "A small trend that draws in and morphs to new values.",
       "group": "Charts",
       "variants": 1,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/sparkline/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/sparkline",
       "files": [
@@ -1086,6 +1090,7 @@
       "description": "A ring that sweeps in; tap a segment to lift it out.",
       "group": "Charts",
       "variants": 1,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/donut/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/donut",
       "files": [
@@ -1112,6 +1117,7 @@
       "description": "Overlapping avatars you hold to name, with everyone in a sheet.",
       "group": "Motion",
       "variants": 3,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/avatar-group/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/avatar-group",
       "files": [
@@ -1149,6 +1155,7 @@
       "description": "Photos that grow full screen, zoom and swipe away.",
       "group": "Motion",
       "variants": 1,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/image-viewer/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/image-viewer",
       "files": [
@@ -1181,6 +1188,7 @@
       "description": "Drag a divider to compare two images.",
       "group": "Motion",
       "variants": 2,
+      "launchedAt": "2026-12-20",
       "readme": "src/components/before-after/README.md",
       "source": "https://github.com/starc007/beui-native/tree/main/src/components/before-after",
       "files": [
